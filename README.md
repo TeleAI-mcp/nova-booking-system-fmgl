@@ -1,2 +1,3 @@
-# nova-booking-system-fmgl
-Automated issue comment bot repository
+# Nova Booking System Fmgl
+
+Automated issue comment bot repository.
